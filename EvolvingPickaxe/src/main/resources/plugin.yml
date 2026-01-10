@@ -1,0 +1,25 @@
+name: EvolvingPickaxe
+version: 1.0.0
+main: com.williamdeclercq.evolvingpickaxe.EvolvingPickaxePlugin
+api-version: '1.21'
+description: Pickaxe that evolves with XP and gains special abilities
+author: WilliamDeclercq
+website: https://github.com/williamdeclercq1504-dotcom
+
+commands:
+  pickaxe:
+    description: View your pickaxe stats and upgrade options
+    usage: /pickaxe
+    aliases: [pick, evolve]
+  givepickaxe:
+    description: Give yourself or another player an evolving pickaxe
+    usage: /givepickaxe [player]
+    permission: evolvingpickaxe.give
+
+permissions:
+  evolvingpickaxe.give:
+    description: Allows giving evolving pickaxes
+    default: op
+  evolvingpickaxe.use:
+    description: Allows using evolving pickaxes
+    default: true

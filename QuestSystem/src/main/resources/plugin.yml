@@ -1,0 +1,24 @@
+name: QuestSystem
+version: 1.0.0
+main: com.williamdeclercq.questsystem.QuestSystemPlugin
+api-version: '1.21'
+description: Daily and weekly quest system to keep players engaged
+author: WilliamDeclercq
+
+commands:
+  quests:
+    description: View your active quests
+    usage: /quests
+    aliases: [quest, q]
+  questadmin:
+    description: Admin commands for quest management
+    usage: /questadmin <reload|reset>
+    permission: questsystem.admin
+
+permissions:
+  questsystem.admin:
+    description: Allows quest administration
+    default: op
+  questsystem.use:
+    description: Allows using the quest system
+    default: true

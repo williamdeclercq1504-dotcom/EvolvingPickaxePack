@@ -1,0 +1,20 @@
+name: CustomEvents
+version: 1.0.0
+main: com.williamdeclercq.customevents.CustomEventsPlugin
+api-version: '1.21'
+description: Random world events that reward players with unique items and challenges
+author: WilliamDeclercq
+
+commands:
+  events:
+    description: View active server events
+    usage: /events
+  triggerevent:
+    description: Manually trigger an event (admin only)
+    usage: /triggerevent <event>
+    permission: customevents.admin
+
+permissions:
+  customevents.admin:
+    description: Allows triggering events manually
+    default: op
