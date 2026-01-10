@@ -1,0 +1,12 @@
+name: MobArena
+version: '1.0.0'
+main: com.williamdeclercq.mobarena.MobArenaPlugin
+api-version: '1.21'
+author: williamdeclercq
+description: Arène de survie avec vagues de monstres
+
+commands:
+  arena:
+    description: Rejoindre ou quitter l'arène
+    usage: /<command> [join|leave|start]
+    aliases: [ma, mobarena]

@@ -1,0 +1,6 @@
+name: CustomEnchants
+version: '1.0.0'
+main: com.williamdeclercq.customenchants.CustomEnchantsPlugin
+api-version: '1.21'
+author: williamdeclercq
+description: Enchantements personnalisés avec effets spéciaux

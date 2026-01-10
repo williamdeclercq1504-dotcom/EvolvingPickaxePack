@@ -1,0 +1,12 @@
+name: LuckyBlocks
+version: '1.0.0'
+main: com.williamdeclercq.luckyblocks.LuckyBlocksPlugin
+api-version: '1.21'
+author: williamdeclercq
+description: Blocs chanceux avec récompenses/événements aléatoires
+
+commands:
+  luckyblock:
+    description: Obtenir un Lucky Block
+    usage: /<command>
+    aliases: [lb, lucky]

@@ -1,0 +1,16 @@
+name: PlayerLeveling
+version: '1.0.0'
+main: com.williamdeclercq.playerleveling.PlayerLevelingPlugin
+api-version: '1.21'
+author: williamdeclercq
+description: Système de niveaux RPG avec compétences
+
+commands:
+  level:
+    description: Voir ton niveau actuel
+    usage: /<command>
+    aliases: [lvl, lv]
+  skills:
+    description: Voir tes compétences
+    usage: /<command>
+    aliases: [skill, competences]
