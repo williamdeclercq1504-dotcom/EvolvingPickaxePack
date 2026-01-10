@@ -1,0 +1,12 @@
+name: ChallengesSystem
+version: '1.0.0'
+main: com.williamdeclercq.challenges.ChallengesPlugin
+api-version: '1.21'
+author: williamdeclercq
+description: Système de défis journaliers/hebdomadaires
+
+commands:
+  challenges:
+    description: Voir les défis disponibles
+    usage: /<command>
+    aliases: [challenge, defis, defi]

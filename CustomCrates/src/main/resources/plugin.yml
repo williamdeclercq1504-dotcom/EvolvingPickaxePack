@@ -1,0 +1,16 @@
+name: CustomCrates
+version: '1.0.0'
+main: com.williamdeclercq.customcrates.CustomCratesPlugin
+api-version: '1.21'
+author: williamdeclercq
+description: Système de caisses avec clés et récompenses
+
+commands:
+  crate:
+    description: Obtenir une caisse
+    usage: /<command> <common|rare|epic|legendary>
+    aliases: [caisse]
+  key:
+    description: Obtenir une clé
+    usage: /<command>
+    aliases: [cle]

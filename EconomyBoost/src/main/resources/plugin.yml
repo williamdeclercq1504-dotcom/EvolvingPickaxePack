@@ -1,0 +1,24 @@
+name: EconomyBoost
+version: '1.0.0'
+main: com.williamdeclercq.economyboost.EconomyBoostPlugin
+api-version: '1.21'
+author: williamdeclercq
+description: Système d'économie amélioré avec métiers et boutiques
+
+commands:
+  money:
+    description: Voir ton argent
+    usage: /<command>
+    aliases: [balance, bal, argent]
+  job:
+    description: Choisir ou voir les métiers
+    usage: /<command> [métier]
+    aliases: [jobs, metier]
+  shop:
+    description: Ouvrir la boutique
+    usage: /<command>
+    aliases: [boutique, store]
+  pay:
+    description: Envoyer de l'argent à un joueur
+    usage: /<command> <joueur> <montant>
+    aliases: [payer]
